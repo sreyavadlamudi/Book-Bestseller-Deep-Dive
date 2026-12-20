@@ -1,1 +1,4 @@
 Description: Examine the factors that contribute to a book's popularity and sales using data on popular novels and reader engagement to build a comprehensive recommendation system.
+Files:
+BookPortfolio(1) contains the four visualizations done for this analysis
+BookSentiment(1) contains the word cloud analysis done based on book descriptions
